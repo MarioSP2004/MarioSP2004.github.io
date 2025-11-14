@@ -1,0 +1,89 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Documento sin t&iacute;tulo</title>
+<style type="text/css"> 
+    <!-- 
+    body  {
+    	font: 100% Verdana, Arial, Helvetica, sans-serif;
+    	background: #666666;
+    	margin: 0; /* es recomendable ajustar a cero el margen y el relleno del elemento body para lograr la compatibilidad con la configuración predeterminada de los diversos navegadores */
+    	padding: 0;
+    	text-align: center; /* esto centra el contenedor en los navegadores IE 5*. El texto se ajusta posteriormente con el valor predeterminado de alineación a la izquierda en el selector #container */
+    	color: #000000;
+    }
+    .thrColFix #container { 
+    	width: 780px;  /* el uso de 20px menos que un ancho completo de 800px da cabida a los bordes del navegador y evita la aparición de una barra de desplazamiento horizontal */
+    	background: #FFFFFF;
+    	margin: 0 auto; /* los márgenes automáticos (conjuntamente con un ancho) centran la página */
+    	border: 1px solid #000000;
+    	text-align: left; /* esto anula text-align: center en el elemento body. */
+    } 
+    .thrColFix #sidebar1 {
+    	float: left; /* dado que este elemento es flotante, debe asignarse un ancho */
+    	width: 150px; /* el ancho real de este div, en navegadores que cumplen los estándares, o el modo de estándares de Internet Explorer, incluirá el relleno y el borde además del ancho */
+    	background: #EBEBEB; /* el color de fondo se mostrará a lo largo de todo el contenido de la columna, pero no más allá */
+    	padding: 15px 10px 15px 20px; /* el relleno mantiene el contenido del div alejado de los bordes */
+    }
+    .thrColFix #sidebar2 {
+    	float: right; /* dado que este elemento es flotante, debe asignarse un ancho */
+    	width: 160px; /* el ancho real de este div, en navegadores que cumplen los estándares, o el modo de estándares de Internet Explorer, incluirá el relleno y el borde además del ancho */
+    	background: #EBEBEB; /* el color de fondo se mostrará a lo largo de todo el contenido de la columna, pero no más allá */
+    	padding: 15px 10px 15px 20px; /* el relleno mantiene el contenido del div alejado de los bordes */
+    }
+    .thrColFix #mainContent { 
+    	margin: 0 200px; /* los márgenes derecho e izquierdo de este elemento div crean las dos columnas externas de los lados de la página. Con independencia de la cantidad de contenido que incluyan los divs de las barras laterales, permanecerá el espacio de la columna. Puede quitar este margen si desea que el texto del div #mainContent llene el espacio de las barras laterales cuando termine el contenido de cada una de ellas. */
+    	padding: 0 10px; /* recuerde que el relleno es el espacio situado dentro del cuadro div y que el margen es el espacio situado fuera del cuadro div */
+    }
+    .fltrt { /* esta clase puede utilizarse para que un elemento flote en la parte derecha de la página. El elemento flotante debe preceder al elemento junto al que debe aparecer en la página. */
+    	float: right;
+    	margin-left: 8px;
+    }
+    .fltlft { /* esta clase puede utilizarse para que un elemento flote en la parte izquierda de la página. */
+    	float: left;
+    	margin-right: 8px;
+    }
+    .clearfloat { /* esta clase debe colocarse en un elemento div o break y debe ser el último elemento antes del cierre de un contenedor que incluya completamente a un elemento flotante */
+    	clear:both;
+        height:0;
+        font-size: 1px;
+        line-height: 0px;
+    }
+    --> 
+    </style><!--[if IE 5]>
+    <style type="text/css"> 
+    /* coloque las reparaciones del modelo de cuadro para IE 5* en este comentario condicional */
+    .thrColFix #sidebar1 { width: 180px; }
+    .thrColFix #sidebar2 { width: 190px; }
+    </style>
+    <![endif]--><!--[if IE]>
+    <style type="text/css"> 
+    /* coloque las reparaciones de css para todas las versiones de IE en este comentario condicional */
+    .thrColFix #sidebar2, .thrColFix #sidebar1 { padding-top: 30px; }
+    .thrColFix #mainContent { zoom: 1; }
+    /* la propiedad zoom propia que se indica más arriba proporciona a IE el hasLayout que necesita para evitar diversos errores */
+    </style>
+    <![endif]--></head>
+
+<body class="thrColFix">
+
+    <div id="container">
+      <div id="sidebar1">
+      <h3>Windows.</h3>
+        <p>Es el sistema operativo mas habitual y utilizado por los usuarios .A medida que ha pasado el tiempo este se ha ido aztualizando y sacando nuevas versiones hasta el Windows 11 que es el actual,pasando por el Windows 10 , el Windows 7 o el WindowsXP .</p>
+        <!-- end #sidebar1 --></div>
+      <div id="sidebar2">
+        <h3>Otros no tan habituales </h3>
+        <p>Mac OS es el sistema operativo creado y utilizado para los apratos apple , es un bues sistema operativopero por su exclusividad es menos untilizado que Windows.</p>
+        <p>Tambien hay otro SO como Unix ,Solaris o  Linux con el que hemos trabajado en clase.</p>
+        <p>&nbsp;</p>
+        <!-- end #sidebar2 --></div>
+      <div id="mainContent">
+        <h1>SISTEMAS OPERATIVOS </h1>
+        <p>Un sistema operativo es un software fundamental que actúa como intermediario entre el hardware y el usuario de un dispositivo, gestionando recursos como la memoria, el procesador y los periféricos, y permitiendo la ejecución de aplicaciones.<img src="../imagenes/sis.jpg" width="162" height="95" /></p>
+        <!-- end #mainContent --></div>
+    	<!-- Este elemento de eliminación siempre debe ir inmediatamente después del div #mainContent para forzar al div #container a que contenga todos los elementos flotantes hijos --><br class="clearfloat" />
+    <!-- end #container --></div>
+    </body>
+</html>
